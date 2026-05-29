@@ -1,6 +1,10 @@
 <div align="center">
 
+
+
 <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:2563eb,100:0f172a&text=AI%20Emotion%20%26%20Age%20Detector&fontColor=ffffff&fontSize=40&fontAlignY=40&desc=Real-Time%20Face%20Analysis%20with%20DeepFace%20%26%20OpenCV&descAlignY=63&animation=twinkling" width="100%" />
+
+
 
 # 🧠 سامانه هوشمند و بی‌درنگ تشخیص احساسات و تخمین سن با هوش مصنوعی
 
